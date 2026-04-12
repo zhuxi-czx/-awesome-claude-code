@@ -70,6 +70,7 @@ Use Claude Code inside your editor:
 
 - [OpenClaw WeChat Plugin](https://www.npmjs.com/package/@tencent-weixin/openclaw-weixin) — WeChat channel plugin for OpenClaw
 - [Claude Code Hooks](https://docs.anthropic.com/en/docs/claude-code/hooks) — Automate behaviors with shell command hooks
+- [toprank](https://github.com/nowork-studio/toprank) — Open-source Claude Code plugin with 9 SEO and Google Ads skills for traffic audits, schema markup, bid updates, and CMS publishing
 
 ## Tutorials & Guides
 

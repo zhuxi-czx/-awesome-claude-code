@@ -57,6 +57,7 @@ Extend Claude Code's capabilities by connecting to external tools and services v
 - [GitHub MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/github) — GitHub API access
 - [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) — File system operations
 - [Brave Search MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) — Web search
+- [NotFair](https://notfair.co) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose campaign performance, recommend optimizations, and execute approved changes via the Google Ads API. Source: github.com/nowork-studio/toprank. Free tier available.
 
 ## IDE Integrations
 

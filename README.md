@@ -68,6 +68,7 @@ Use Claude Code inside your editor:
 
 ## Plugins & Extensions
 
+- [NotFair](https://github.com/nowork-studio/NotFair) — Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads (~2.9k stars, MIT). Connects to live data via [Google Ads MCP](https://github.com/nowork-studio/NotFair/tree/main/google-ads), Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP; covers site analysis, keyword research, meta tags, schema markup, and ad campaign management.
 - [OpenClaw WeChat Plugin](https://www.npmjs.com/package/@tencent-weixin/openclaw-weixin) — WeChat channel plugin for OpenClaw
 - [Claude Code Hooks](https://docs.anthropic.com/en/docs/claude-code/hooks) — Automate behaviors with shell command hooks
 
